@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voter Verification</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Voter Verification</h2>
+        <form id="voterForm">
+            <div class="form-group">
+                <label for="voterId">Voter ID Number *</label>
+                <input type="text" id="voterId" name="voterId" placeholder="Enter Unique ID" required>
+            </div>
+            <div class="form-group">
+                <label for="fullName">Full Name (as per records) *</label>
+                <input type="text" id="fullName" name="fullName" required>
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <button type="submit">Verify & Continue</button>
+        </form>
+    </div>
+</body>
+</html>
